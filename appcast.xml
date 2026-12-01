@@ -3,6 +3,19 @@
   <channel>
     <title>NojBand</title>
     <item>
+      <title>NojBand 1.0.1</title>
+      <pubDate>Tue, 01 Dec 2026 18:03:46 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/jonathanboparai/NojBand-releases/releases/tag/v1.0.1</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li>A tidier installer window: drag NojBand onto Applications</li>
+<li>Smoother page switching</li>
+<li>Chords on the Play page now listen only when you press Listen (⌥⌘L)</li>
+<li>Your Rigs load right away, even before the microphone is allowed</li></ul>]]></description>
+      <enclosure url="https://github.com/jonathanboparai/NojBand-releases/releases/download/v1.0.1/NojBand-1.0.1.dmg" sparkle:edSignature="pNGN8E9APb6wpiN3jZkOLPByae1cYKFPSdQNUAWZKG6ErpvBwzbU2TFFiPio5Rfr2RvmQjx46Zc1nFbwEzqlDQ==" length="5261949" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>NojBand 1.0</title>
       <pubDate>Tue, 01 Dec 2026 17:48:07 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
@@ -16,6 +29,5 @@
 <li>Piano Roll for keys</li>
 <li>Updates itself from now on</li></ul>]]></description>
       <enclosure url="https://github.com/jonathanboparai/NojBand-releases/releases/download/v1.0/NojBand-1.0.dmg" sparkle:edSignature="D+xz6L1bkuTSDsnl5zy0VmzkGeYTWyEn7Iv2a/unCfn5I3he0mkoVO6DxM88cv/bIMUW1F2jXxik/wFErxawBw==" length="5907437" type="application/octet-stream"/>
-    </item>
-  </channel>
+    </item>  </channel>
 </rss>
