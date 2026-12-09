@@ -3,6 +3,23 @@
   <channel>
     <title>NojBand</title>
     <item>
+      <title>NojBand 2.0.1</title>
+      <pubDate>Wed, 09 Dec 2026 22:29:08 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/jonathanboparai/NojBand-releases/releases/tag/v2.0.1</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><p>## Fixes</p>
+<li>**Plugin crash fixed.** Plugins like Splice INSTRUMENT no longer crash NojBand when they load.</li>
+<li>**Video export with third-party instruments.** Exporting a Piano Roll video now works with instruments like Splice: the Rig plays the piece live and NojBand records it.</li>
+<li>**Plugin switch direction.** The plugin on/off switch no longer works backwards.</li>
+<li>**Layout at small window sizes.** Panes no longer overlap at any window width.</li>
+<p>## New</p>
+<li>**Piano Roll notes on MIDI takes.** Every take from a Rig with a MIDI input keeps its notes; open it in the Piano Roll or export it as a video.</li>
+<li>**Crash recovery.** If a plugin crashed NojBand, the next launch opens your Rig without it and offers Try Again or Remove. After any crash, Copy Crash Details gives you a report to send. Nothing is sent automatically.</li></ul>]]></description>
+      <enclosure url="https://github.com/jonathanboparai/NojBand-releases/releases/download/v2.0.1/NojBand-2.0.1.dmg" sparkle:edSignature="rViwIk4FuMHX60ssQNK81Cm9+ffu/PZYOEfZNxRRm4Td67pJDaJR8JhdWpMYrZD0678+LJdeqZY220MiqzrnDw==" length="7681732" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>NojBand 2.0</title>
       <pubDate>Wed, 09 Dec 2026 12:22:22 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
