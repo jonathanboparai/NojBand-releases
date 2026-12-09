@@ -3,6 +3,33 @@
   <channel>
     <title>NojBand</title>
     <item>
+      <title>NojBand 2.0</title>
+      <pubDate>Wed, 09 Dec 2026 12:22:22 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/jonathanboparai/NojBand-releases/releases/tag/v2.0</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li>Record: takes with waveforms, trimming, mute and solo, and exports of the mix or each track</li>
+<li>Record a second input as its own track, such as a room mic alongside your instrument</li>
+<li>A looper on the Record page: record, overdub, undo and save a loop as a take</li>
+<li>Pads: a page of ambient pads in any key, with smooth crossfades</li>
+<li>A new Tuner with a clearer gauge and the notes around the one you play</li>
+<li>Grand Piano and Drum Kit sounds, a free download from Settings › Sounds</li>
+<li>An on-screen drum kit and drum pads, played with the mouse, your computer keyboard or MIDI</li>
+<li>Piano Roll: record, replay and export a video of what you played, with its audio</li>
+<li>Setup for external keyboards and digital pianos (beta): hear the instrument's own sound through NojBand, or play a NojBand instrument from its keys</li>
+<li>Presets for any Audio Unit, from every maker</li>
+<li>The Key detector saves keys and keeps a history</li>
+<li>Audio uses only the devices you choose. If one is unplugged, NojBand tells you and waits instead of switching by itself</li>
+<li>Settings is now part of the main window</li>
+<li>Audio rests when nothing has played for a while, and starts again when you play</li>
+<li>Uses much less energy when idle</li>
+<li>A refreshed look throughout, in light and dark</li>
+<li>Fixes: a wrong latency reading, a crash while scanning plugins, a crash when removing the song on screen in Learn, and a process left running after Quit</li>
+<li>Removed: the Key detector's capo suggestions and tempo detection (the manual capo stays)</li></ul>]]></description>
+      <enclosure url="https://github.com/jonathanboparai/NojBand-releases/releases/download/v2.0/NojBand-2.0.dmg" sparkle:edSignature="giJVHcu7wsLB795W3BF+nOyOxND2SI1UYpN8VBl6IltASS8Xg+DUvLrkg1CuZbD+r98MAvyTw0o1zwLuUzHlBw==" length="7536146" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>NojBand 1.0.1</title>
       <pubDate>Tue, 01 Dec 2026 18:03:46 +0000</pubDate>
       <sparkle:version>3</sparkle:version>
@@ -29,5 +56,6 @@
 <li>Piano Roll for keys</li>
 <li>Updates itself from now on</li></ul>]]></description>
       <enclosure url="https://github.com/jonathanboparai/NojBand-releases/releases/download/v1.0/NojBand-1.0.dmg" sparkle:edSignature="D+xz6L1bkuTSDsnl5zy0VmzkGeYTWyEn7Iv2a/unCfn5I3he0mkoVO6DxM88cv/bIMUW1F2jXxik/wFErxawBw==" length="5907437" type="application/octet-stream"/>
-    </item>  </channel>
+    </item>
+  </channel>
 </rss>
