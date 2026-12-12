@@ -3,6 +3,18 @@
   <channel>
     <title>NojBand</title>
     <item>
+      <title>NojBand 2.0.2</title>
+      <pubDate>Sat, 12 Dec 2026 02:38:52 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/jonathanboparai/NojBand-releases/releases/tag/v2.0.2</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li>NojBand now runs on macOS 15 Sequoia and on Intel Macs</li>
+<li>A more realistic on-screen drum kit, with Natural Maple, Blue Sparkle and Red Sparkle finishes (Settings › Appearance), and fixes for Drums Rigs: the Inputs panel shows a drum strip, and sound packs show their own name and icon</li>
+<li>On Intel Macs, audio starts with a 256-sample buffer for steady sound</li></ul>]]></description>
+      <enclosure url="https://github.com/jonathanboparai/NojBand-releases/releases/download/v2.0.2/NojBand-2.0.2.dmg" sparkle:edSignature="HMv1TTZXJWV7s5j2Sn1Bp8HnqmwO7c63F+HKJaNZxXqxV510f3rqbBuB5SmbgioKM2VWt8Ydr4k/QGi7POsKAQ==" length="13263245" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>NojBand 2.0.1</title>
       <pubDate>Wed, 09 Dec 2026 22:29:08 +0000</pubDate>
       <sparkle:version>5</sparkle:version>

@@ -4,13 +4,23 @@ A practice and band app for every instrument, for your Mac.
 
 ## [⬇︎ Download NojBand](https://github.com/jonathanboparai/NojBand-releases/releases/latest)
 
-Needs macOS 26 or later on a Mac with Apple silicon (M1 or newer). Current version: **2.0**.
+Needs macOS 15 Sequoia or later, on a Mac with Apple silicon or Intel. Current version: **2.0.2**.
 
 ## Install
 
 1. Open the downloaded `NojBand-….dmg` and drag NojBand into Applications.
 2. Open NojBand from Applications. NojBand isn't notarized by Apple yet, so macOS says it can't check it; press **Done**.
 3. Open **System Settings › Privacy & Security**, scroll down, press **Open Anyway** next to NojBand, and confirm. From then on it opens normally and updates itself.
+
+## If macOS won't open NojBand
+
+NojBand isn't notarized by Apple yet, so on some Macs macOS says the app is "damaged" or "can't be opened", and "Open Anyway" doesn't appear. The app is fine: macOS puts a quarantine tag on everything downloaded from the internet, and it is that tag it objects to. You can remove the tag from NojBand alone. Open **Terminal** (Applications › Utilities), paste this line, press Return, then open NojBand again:
+
+```
+xattr -dr com.apple.quarantine /Applications/NojBand.app
+```
+
+This changes only NojBand: it removes the "downloaded from the internet" tag from that one app. Gatekeeper, macOS's protection for every other app, stays on. If you haven't moved NojBand to Applications yet, drag it there first.
 
 ## Updating
 
